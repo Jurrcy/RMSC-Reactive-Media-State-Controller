@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>RMSC</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>RMSC</h1>
+            <p class="subtitle">Reactive Media State Controller</p>
+        </header>
+
+        <section class="status-section">
+            <div class="status-row">
+                <span class="label">Server</span>
+                <div class="status-badge" id="serverStatus">
+                    <span class="status-dot disconnected"></span>
+                    <span class="status-text">Disconnected</span>
+                </div>
+            </div>
+            <div class="status-row">
+                <span class="label">Premiere</span>
+                <div class="status-badge" id="premiereStatus">
+                    <span class="status-dot unknown"></span>
+                    <span class="status-text">Unknown</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="tabs-section">
+            <h2>Select Tab to Control</h2>
+            <div class="tabs-list" id="tabsList">
+                <div class="loading">Loading tabs...</div>
+            </div>
+        </section>
+
+        <section class="selected-section" id="selectedSection" style="display: none;">
+            <h2>Controlling</h2>
+            <div class="selected-tab" id="selectedTab">
+                <span class="tab-title">No tab selected</span>
+                <button class="btn-clear" id="clearBtn" title="Clear selection">✕</button>
+            </div>
+        </section>
+
+        <section class="test-section" id="testSection" style="display: none;">
+            <h2>Manual Test</h2>
+            <div class="test-buttons">
+                <button class="btn btn-test" id="testPauseBtn">⏸ Pause</button>
+                <button class="btn btn-test" id="testResumeBtn">▶ Resume</button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <button class="btn btn-secondary" id="refreshBtn">Refresh Tabs</button>
+        </footer>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

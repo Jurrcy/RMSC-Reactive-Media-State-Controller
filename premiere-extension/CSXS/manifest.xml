@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.rmsc.premierecontroller" ExtensionBundleVersion="1.0.0" ExtensionBundleName="RMSC">
+    
+    <ExtensionList>
+        <Extension Id="com.rmsc.premierecontroller.panel" Version="1.0.0"/>
+    </ExtensionList>
+    
+    <ExecutionEnvironment>
+        <HostList>
+            <!-- Premiere Pro CC 2019 and later -->
+            <Host Name="PPRO" Version="[13.0,99.9]"/>
+        </HostList>
+        
+        <LocaleList>
+            <Locale Code="All"/>
+        </LocaleList>
+        
+        <RequiredRuntimeList>
+            <RequiredRuntime Name="CSXS" Version="9.0"/>
+        </RequiredRuntimeList>
+    </ExecutionEnvironment>
+    
+    <DispatchInfoList>
+        <Extension Id="com.rmsc.premierecontroller.panel">
+            <DispatchInfo>
+                <Resources>
+                    <MainPath>./index.html</MainPath>
+                    <ScriptPath>./jsx/host.jsx</ScriptPath>
+                    <CEFCommandLine>
+                        <Parameter>--allow-file-access-from-files</Parameter>
+                        <Parameter>--disable-web-security</Parameter>
+                    </CEFCommandLine>
+                </Resources>
+                
+                <Lifecycle>
+                    <AutoVisible>true</AutoVisible>
+                </Lifecycle>
+                
+                <UI>
+                    <Type>Panel</Type>
+                    <Menu>RMSC - Playback Controller</Menu>
+                    <Geometry>
+                        <Size>
+                            <Height>200</Height>
+                            <Width>250</Width>
+                        </Size>
+                        <MinSize>
+                            <Height>150</Height>
+                            <Width>200</Width>
+                        </MinSize>
+                    </Geometry>
+                    <Icons/>
+                </UI>
+            </DispatchInfo>
+        </Extension>
+    </DispatchInfoList>
+    
+</ExtensionManifest>
